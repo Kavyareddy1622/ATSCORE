@@ -1,0 +1,6 @@
+{
+  "name": "ATS Pro: Smart Resume Checker",
+  "description": "An AI-powered ATS score checker that compares your resume against job descriptions to provide optimization tips and keyword matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
